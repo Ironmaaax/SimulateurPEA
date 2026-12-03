@@ -1,60 +1,60 @@
 {
   "source": "Yahoo Finance (cours de clôture ou dernier cours, en EUR)",
-  "updated": "2026-12-03T10:18:58Z",
+  "updated": "2026-12-03T18:30:37Z",
   "etfs": {
     "PUST": {
       "symbol": "PUST.PA",
-      "price": 100.7,
+      "price": 102.54,
       "date": "2026-12-03",
-      "change1d": -0.0042,
-      "ytd": 0.1604,
-      "perf1y": 0.1448,
-      "vol1y": 0.2101
+      "change1d": 0.014,
+      "ytd": 0.1816,
+      "perf1y": 0.1658,
+      "vol1y": 0.2104
     },
     "PSP5": {
       "symbol": "PSP5.PA",
-      "price": 59.75,
+      "price": 60.27,
       "date": "2026-12-03",
-      "change1d": -0.006,
-      "ytd": 0.1656,
-      "perf1y": 0.1645,
-      "vol1y": 0.131
+      "change1d": 0.0027,
+      "ytd": 0.1758,
+      "perf1y": 0.1746,
+      "vol1y": 0.1309
     },
     "PCEU": {
       "symbol": "PCEU.PA",
-      "price": 40.7,
+      "price": 40.79,
       "date": "2026-12-03",
-      "change1d": -0.0007,
-      "ytd": 0.1375,
-      "perf1y": 0.1687,
+      "change1d": 0.0015,
+      "ytd": 0.14,
+      "perf1y": 0.1713,
       "vol1y": 0.1346
     },
     "PTPXE": {
       "symbol": "PTPXE.PA",
-      "price": 39.85,
+      "price": 39.925,
       "date": "2026-12-03",
-      "change1d": 0.0026,
-      "ytd": 0.2449,
-      "perf1y": 0.2586,
-      "vol1y": 0.1977
+      "change1d": 0.0045,
+      "ytd": 0.2473,
+      "perf1y": 0.261,
+      "vol1y": 0.1978
     },
     "PAEEM": {
       "symbol": "PAEEM.PA",
-      "price": 34.46,
+      "price": 34.795,
       "date": "2026-12-03",
-      "change1d": 0.0042,
-      "ytd": 0.202,
-      "perf1y": 0.2211,
-      "vol1y": 0.2599
+      "change1d": 0.014,
+      "ytd": 0.2136,
+      "perf1y": 0.2329,
+      "vol1y": 0.2603
     },
     "PAASI": {
       "symbol": "PAASI.PA",
-      "price": 37.195,
+      "price": 37.69,
       "date": "2026-12-03",
-      "change1d": 0.0083,
-      "ytd": 0.2315,
-      "perf1y": 0.2535,
-      "vol1y": 0.2972
+      "change1d": 0.0217,
+      "ytd": 0.2479,
+      "perf1y": 0.2702,
+      "vol1y": 0.2978
     }
   }
 }
