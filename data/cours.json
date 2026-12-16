@@ -1,60 +1,60 @@
 {
   "source": "Yahoo Finance (cours de clôture ou dernier cours, en EUR)",
-  "updated": "2026-12-16T18:58:23Z",
+  "updated": "2026-12-16T23:15:38Z",
   "etfs": {
     "PUST": {
       "symbol": "PUST.PA",
-      "price": 97.22,
-      "date": "2026-12-16",
-      "change1d": 0.0009,
-      "ytd": 0.1203,
-      "perf1y": 0.1404,
-      "vol1y": 0.2126
+      "price": 97.13,
+      "date": "2026-12-15",
+      "change1d": -0.0138,
+      "ytd": 0.1193,
+      "perf1y": 0.1306,
+      "vol1y": 0.2127
     },
     "PSP5": {
       "symbol": "PSP5.PA",
-      "price": 56.95,
-      "date": "2026-12-16",
-      "change1d": -0.0005,
-      "ytd": 0.111,
-      "perf1y": 0.1299,
+      "price": 56.98,
+      "date": "2026-12-15",
+      "change1d": -0.0162,
+      "ytd": 0.1116,
+      "perf1y": 0.1228,
       "vol1y": 0.1333
     },
     "PCEU": {
       "symbol": "PCEU.PA",
-      "price": 38.995,
-      "date": "2026-12-16",
-      "change1d": -0.0085,
-      "ytd": 0.0899,
-      "perf1y": 0.1133,
-      "vol1y": 0.1357
+      "price": 39.33,
+      "date": "2026-12-15",
+      "change1d": -0.0121,
+      "ytd": 0.0992,
+      "perf1y": 0.1178,
+      "vol1y": 0.1355
     },
     "PTPXE": {
       "symbol": "PTPXE.PA",
-      "price": 37.815,
-      "date": "2026-12-16",
-      "change1d": -0.0034,
-      "ytd": 0.1813,
-      "perf1y": 0.1823,
+      "price": 37.945,
+      "date": "2026-12-15",
+      "change1d": -0.017,
+      "ytd": 0.1854,
+      "perf1y": 0.1735,
       "vol1y": 0.1991
     },
     "PAEEM": {
       "symbol": "PAEEM.PA",
-      "price": 32.535,
-      "date": "2026-12-16",
-      "change1d": 0.0059,
-      "ytd": 0.1348,
-      "perf1y": 0.1777,
+      "price": 32.345,
+      "date": "2026-12-15",
+      "change1d": -0.021,
+      "ytd": 0.1282,
+      "perf1y": 0.157,
       "vol1y": 0.2628
     },
     "PAASI": {
       "symbol": "PAASI.PA",
-      "price": 34.865,
-      "date": "2026-12-16",
-      "change1d": 0.0094,
-      "ytd": 0.1544,
-      "perf1y": 0.2101,
-      "vol1y": 0.3006
+      "price": 34.54,
+      "date": "2026-12-15",
+      "change1d": -0.0225,
+      "ytd": 0.1436,
+      "perf1y": 0.1778,
+      "vol1y": 0.3005
     }
   }
 }
