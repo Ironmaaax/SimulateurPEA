@@ -1,60 +1,60 @@
 {
   "source": "Yahoo Finance (cours de clôture ou dernier cours, en EUR)",
-  "updated": "2026-12-18T15:04:33Z",
+  "updated": "2026-12-18T20:34:31Z",
   "etfs": {
     "PUST": {
       "symbol": "PUST.PA",
-      "price": 103.14,
+      "price": 104.02,
       "date": "2026-12-18",
-      "change1d": 0.0112,
-      "ytd": 0.1885,
-      "perf1y": 0.1997,
-      "vol1y": 0.2181
+      "change1d": 0.0198,
+      "ytd": 0.1987,
+      "perf1y": 0.21,
+      "vol1y": 0.2186
     },
     "PSP5": {
       "symbol": "PSP5.PA",
-      "price": 59.54,
+      "price": 60.17,
       "date": "2026-12-18",
-      "change1d": 0.0107,
-      "ytd": 0.1616,
-      "perf1y": 0.1727,
-      "vol1y": 0.1377
+      "change1d": 0.0214,
+      "ytd": 0.1738,
+      "perf1y": 0.1851,
+      "vol1y": 0.1389
     },
     "PCEU": {
       "symbol": "PCEU.PA",
-      "price": 39.795,
+      "price": 39.89,
       "date": "2026-12-18",
-      "change1d": 0.0082,
-      "ytd": 0.1122,
-      "perf1y": 0.1265,
-      "vol1y": 0.1363
+      "change1d": 0.0106,
+      "ytd": 0.1149,
+      "perf1y": 0.1292,
+      "vol1y": 0.1365
     },
     "PTPXE": {
       "symbol": "PTPXE.PA",
-      "price": 39.275,
+      "price": 39.465,
       "date": "2026-12-18",
-      "change1d": 0.0071,
-      "ytd": 0.227,
-      "perf1y": 0.2321,
-      "vol1y": 0.2012
+      "change1d": 0.0119,
+      "ytd": 0.2329,
+      "perf1y": 0.2381,
+      "vol1y": 0.2014
     },
     "PAEEM": {
       "symbol": "PAEEM.PA",
-      "price": 33.515,
+      "price": 33.725,
       "date": "2026-12-18",
-      "change1d": -0.0077,
-      "ytd": 0.169,
-      "perf1y": 0.195,
-      "vol1y": 0.2653
+      "change1d": -0.0015,
+      "ytd": 0.1763,
+      "perf1y": 0.2024,
+      "vol1y": 0.2652
     },
     "PAASI": {
       "symbol": "PAASI.PA",
-      "price": 35.96,
+      "price": 36.185,
       "date": "2026-12-18",
-      "change1d": -0.0121,
-      "ytd": 0.1906,
-      "perf1y": 0.2268,
-      "vol1y": 0.3039
+      "change1d": -0.0059,
+      "ytd": 0.1981,
+      "perf1y": 0.2345,
+      "vol1y": 0.3037
     }
   }
 }
