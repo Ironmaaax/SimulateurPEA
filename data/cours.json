@@ -1,59 +1,59 @@
 {
   "source": "Yahoo Finance (cours de clôture ou dernier cours, en EUR)",
-  "updated": "2026-12-23T15:50:31Z",
+  "updated": "2026-12-23T21:22:10Z",
   "etfs": {
     "PUST": {
       "symbol": "PUST.PA",
-      "price": 104.0,
+      "price": 104.02,
       "date": "2026-12-23",
-      "change1d": 0.0127,
-      "ytd": 0.1984,
-      "perf1y": 0.1962,
+      "change1d": 0.0129,
+      "ytd": 0.1987,
+      "perf1y": 0.1965,
       "vol1y": 0.2202
     },
     "PSP5": {
       "symbol": "PSP5.PA",
-      "price": 60.52,
+      "price": 60.5,
       "date": "2026-12-23",
-      "change1d": 0.007,
-      "ytd": 0.1807,
-      "perf1y": 0.1824,
+      "change1d": 0.0067,
+      "ytd": 0.1803,
+      "perf1y": 0.182,
       "vol1y": 0.1398
     },
     "PCEU": {
       "symbol": "PCEU.PA",
-      "price": 40.82,
+      "price": 40.75,
       "date": "2026-12-23",
-      "change1d": 0.0133,
-      "ytd": 0.1409,
-      "perf1y": 0.1487,
-      "vol1y": 0.1376
+      "change1d": 0.0115,
+      "ytd": 0.1389,
+      "perf1y": 0.1468,
+      "vol1y": 0.1374
     },
     "PTPXE": {
       "symbol": "PTPXE.PA",
-      "price": 39.65,
+      "price": 39.7,
       "date": "2026-12-23",
-      "change1d": 0.0005,
-      "ytd": 0.2387,
-      "perf1y": 0.2356,
+      "change1d": 0.0018,
+      "ytd": 0.2402,
+      "perf1y": 0.2371,
       "vol1y": 0.2015
     },
     "PAEEM": {
       "symbol": "PAEEM.PA",
-      "price": 33.325,
+      "price": 33.355,
       "date": "2026-12-23",
-      "change1d": 0.0023,
-      "ytd": 0.1624,
-      "perf1y": 0.177,
+      "change1d": 0.0032,
+      "ytd": 0.1634,
+      "perf1y": 0.178,
       "vol1y": 0.2657
     },
     "PAASI": {
       "symbol": "PAASI.PA",
-      "price": 35.52,
+      "price": 35.475,
       "date": "2026-12-23",
-      "change1d": 0.0,
-      "ytd": 0.176,
-      "perf1y": 0.1995,
+      "change1d": -0.0013,
+      "ytd": 0.1746,
+      "perf1y": 0.198,
       "vol1y": 0.3048
     }
   }
